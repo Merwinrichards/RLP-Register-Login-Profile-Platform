@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Login</title>
+
+  <!-- BOOTSTRAP REQUIRED -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body class="bg-dark text-light">
+  <div class="container mt-5">
+    <div class="row justify-content-center">
+      <div class="col-md-5">
+        <div class="card p-4 shadow-lg">
+          <h3 class="text-center text-primary mb-3">Login</h3>
+
+          <form id="loginForm">
+            <div class="mb-3">
+              <label>Email</label>
+              <input id="l_email" type="email" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+              <label>Password</label>
+              <input id="l_password" type="password" class="form-control" required />
+            </div>
+
+            <button type="submit" class="btn btn-success w-100">
+              Login
+            </button>
+
+            <p class="mt-2 text-center">
+              New User? <a href="register.html">Register</a>
+            </p>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/login.js"></script>
+</body>
+</html>

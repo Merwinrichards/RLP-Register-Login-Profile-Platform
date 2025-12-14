@@ -1,0 +1,129 @@
+/* -------------------------------------------------------
+   assets/css/style.css
+   Clean, compact, uniquely structured order
+--------------------------------------------------------*/
+
+/* ---------- 1. COLOR SYSTEM & DESIGN TOKENS ---------- */
+:root {
+  --bg: #0f1724;
+  --card: #0b1220;
+  --accent: #4fd1c5;
+  --muted: #9aa6b2;
+  --glass: rgba(255, 255, 255, 0.03);
+}
+
+/* ---------- 2. GLOBAL RESETS & BASE STYLES ---------- */
+* {
+  box-sizing: border-box;
+  font-family: Inter, Segoe UI, Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #071124 0%, #071727 100%);
+  color: #e6eef6;
+}
+
+/* ---------- 3. LAYOUT UTILITIES ---------- */
+.page-center {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ---------- 4. COMPONENTS ---------- */
+
+/* ---- Cards ---- */
+.card {
+  width: 100%;
+  max-width: 420px;
+  padding: 22px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  box-shadow: 0 6px 30px rgba(2, 6, 23, 0.6);
+}
+
+/* ---- Form Elements ---- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: #e9f6f2;
+  background: var(--glass);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(79, 209, 197, 0.06);
+}
+
+/* ---- Buttons ---- */
+.btn {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 0;
+  cursor: pointer;
+  font-weight: 600;
+  background: var(--accent);
+  color: #022;
+}
+
+.btn.ghost {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+/* ---------- 5. TEXT ELEMENTS ---------- */
+h1, h2 {
+  margin: 0 0 12px 0;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+label.small {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.muted {
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+small {
+  display: block;
+  margin-top: 12px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+a {
+  color: inherit;
+  text-decoration: underline;
+}
